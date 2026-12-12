@@ -1,4 +1,4 @@
 #!/bin/bash
 
-cd /home/hackeropuit/site/
-git -C /home/hackeropuit/site/ pull && ./update-events.py && ./update-website.py
+cd /srv/hackeropuit.nl/hackeropuit
+git -C /srv/hackeropuit.nl/hackeropuit pull && ~/.venv/bin/python3 ./update-events.py && ~/.venv/bin/python3 ./update-website.py
