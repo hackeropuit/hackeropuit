@@ -28,6 +28,11 @@ for filename in glob.glob("events/*.yaml"):
 
 # Filter and sort events
 for event in all_events:
+    if 'EndDate' not in event:
+        print("Missing EndDate:", event)
+    if 'StartDate' not in event:
+        print("Missing StartDate:", event)
+
     if event['EndDate'] >= event['StartDate'] and today <= event['EndDate']:
 
         # Quick fix: Force this specific order of fields, since the
