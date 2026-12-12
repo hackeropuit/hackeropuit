@@ -18,5 +18,11 @@
   EndDate: 2026-02-01
   Comment: OpenSourceConf
   URL: https://www.fosdem.org/
+- Name: FOSDEM 2027
+  Location: Brussel, BE
+  StartDate: 2027-01-30
+  EndDate: 2027-01-31
+  Comment: OpenSourceConf
+  URL: https://www.fosdem.org/
 
 ...
