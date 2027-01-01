@@ -54,5 +54,11 @@
   EndDate: 2026-12-30
   Comment: HackerConf
   URL: https://events.ccc.de/congress/2026/infos/startpage.html
+- Name: Easterhegg 2027
+  Location: Wenen, AT
+  StartDate: 2027-03-26
+  EndDate: 2027-03-29
+  Comment: HackerConf
+  URL: https://eh24.easterhegg.eu/
 
 ...
